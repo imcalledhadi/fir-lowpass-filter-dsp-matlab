@@ -31,11 +31,11 @@ FIR_LPF
 
 ## 📂 Repository Contents
 
-- `FIR_LPF.m` — Complete MATLAB script (filter design, `freqz`, spectrogram, FFT comparison, window length sweep)
-- `voice.wav` — 16 kHz speech sample
-- `output.jpg` — Generated time/frequency plots
-- `CEP REPORT.pdf` — Full 7-page DSP analysis report
+- `FIR_LPF.m` - Complete MATLAB script (filter design, `freqz`, spectrogram, FFT comparison, window length sweep)
+- `voice.wav` - 16 kHz speech sample
+- `output.jpg` - Generated time/frequency plots
+- `CEP REPORT.pdf` - Full 7-page DSP analysis report
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
