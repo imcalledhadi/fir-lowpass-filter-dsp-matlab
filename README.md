@@ -22,6 +22,8 @@ Design, frequency-domain analysis, and speech-signal evaluation of **linear-phas
 
 ## 🚀 Run in MATLAB
 
+- **Environment:** **MATLAB** (with Signal Processing Toolbox for `freqz`, `hamming`, `hann`, `spectrogram`)
+
 ```matlab
 % Open MATLAB in the repository root and run:
 FIR_LPF
